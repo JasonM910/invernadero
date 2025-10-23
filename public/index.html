@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Panel Invernadero</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="page__header">
+        <h1>Panel de Monitoreo del Invernadero</h1>
+      </header>
+      <main class="page__main">
+        <section class="visual-panel">
+          <div class="greenhouse" aria-label="Representacion esquematica del invernadero">
+            <div class="greenhouse__frame">
+              <div class="greenhouse__bays">
+                <span class="bay"></span>
+                <span class="bay"></span>
+                <span class="bay"></span>
+                <span class="bay"></span>
+                <span class="bay"></span>
+                <span class="bay"></span>
+                <span class="bay"></span>
+              </div>
+            </div>
+          </div>
+          <p class="visual-panel__caption">Invernadero principal</p>
+        </section>
+        <aside class="info-panel" aria-live="polite">
+          <h2>Tablero en vivo</h2>
+          <div class="info-card">
+            <span class="info-card__label">Hora actual</span>
+            <span id="clock" class="info-card__value">--:--:--</span>
+          </div>
+          <div class="info-card">
+            <span class="info-card__label">Ultima sincronizacion</span>
+            <span id="last-sync" class="info-card__value">Sin datos</span>
+          </div>
+          <div class="info-card">
+            <span class="info-card__label">Variable monitoreada</span>
+            <span id="primary-reading" class="info-card__value">Esperando datos...</span>
+          </div>
+          <section class="info-panel__json">
+            <h3>Datos crudos</h3>
+            <pre id="raw-payload" class="json-output">Esperando datos del invernadero...</pre>
+          </section>
+        </aside>
+      </main>
+    </div>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

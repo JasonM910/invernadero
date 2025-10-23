@@ -1,0 +1,26 @@
+{
+  "invernadero": "Principal",
+  "secciones": [
+    {
+      "id": "A1",
+      "cultivo": "Lechuga romana",
+      "sensores": ["temperatura", "humedad"]
+    },
+    {
+      "id": "A2",
+      "cultivo": "Tomate cherry",
+      "sensores": ["temperatura", "humedad", "co2"]
+    },
+    {
+      "id": "A3",
+      "cultivo": "Albahaca",
+      "sensores": ["humedad", "luminosidad"]
+    },
+    {
+      "id": "A4",
+      "cultivo": "Frutilla",
+      "sensores": ["temperatura", "humedad", "conductividad"]
+    }
+  ],
+  "actualizado": "2025-10-22"
+}

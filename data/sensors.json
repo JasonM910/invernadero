@@ -1,0 +1,20 @@
+{
+  "ultimaLectura": "2025-10-22T17:05:00Z",
+  "variables": {
+    "temperatura": "23.4 deg C",
+    "humedad": "56 %",
+    "co2": "428 ppm",
+    "luminosidad": "780 lx"
+  },
+  "estadoEquipos": {
+    "ventilacion": "activo",
+    "riego": "en espera",
+    "cortinas": "parcialmente cerradas"
+  },
+  "alertas": [
+    {
+      "nivel": "info",
+      "mensaje": "Ventilacion encendida por temperatura elevada."
+    }
+  ]
+}
